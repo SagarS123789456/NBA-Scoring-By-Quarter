@@ -1,0 +1,24 @@
+{
+  "season": "2026-27",
+  "generated_for": "quarter scoring ranks",
+  "files": {
+    "data/2026-27/quarters/q1.csv": "Points and minutes scored in the 1st quarter",
+    "data/2026-27/quarters/q2.csv": "Points and minutes scored in the 2nd quarter",
+    "data/2026-27/quarters/q3.csv": "Points and minutes scored in the 3rd quarter",
+    "data/2026-27/quarters/q4.csv": "Points and minutes scored in the 4th quarter",
+    "data/2026-27/quarters/season.csv": "Full-game points, used for the season scoring rank",
+    "data/2026-27/ranks/player-quarter-ranks.csv": "One row per player with season rank and each quarter rank",
+    "data/2026-27/ranks/most-consistent.json": "Players qualified in all four quarters, best average rank first"
+  },
+  "through": "2026-12-06",
+  "games": 329,
+  "validation": {
+    "games_checked": 329,
+    "mean_abs_quarter_points_vs_linescore": 0.006,
+    "games_with_quarter_point_mismatch": 1,
+    "mean_abs_all_points_vs_box": 0.006,
+    "games_with_box_point_mismatch": 1,
+    "median_max_player_minute_gap": 0.483,
+    "games_with_minute_gap_over_2": 24
+  }
+}
