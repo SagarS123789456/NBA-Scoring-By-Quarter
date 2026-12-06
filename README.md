@@ -14,6 +14,8 @@ NBA Scoring by Quarter explores how players score across each period, revealing 
 | `data/2026-27/quarters/season.csv` | Full-game points, for the season scoring rank |
 | `data/2026-27/ranks/player-quarter-ranks.csv` | One row per player: season rank and each quarter rank |
 | `data/2026-27/ranks/most-consistent.json` | Players qualified in all four quarters, best average rank first |
+| `data/2026-27/ranks/quarter-kings.csv` | The rank-1 scorer in each quarter |
+| `data/2026-27/ranks/rank-variability.csv` | Players qualified in all four quarters, smallest rank spread first |
 | `data/2026-27/manifest.json` | File index, date range, and check against the box score |
 
 A player is ranked in a quarter when he has played at least half his team's games and averaged at least 4 minutes in that quarter. The rank is points in that quarter divided by games played.

@@ -3,7 +3,7 @@
   "source": "ESPN play-by-play and box scores",
   "nba_stats_endpoint": "timed out; official period splits were not used",
   "through": "2026-12-06",
-  "games": 329,
+  "games": 330,
   "qualifier": {
     "games": "at least half of the player's current team's completed games",
     "minutes_per_game_in_quarter": 4.0,
@@ -12,7 +12,7 @@
   },
   "consistency": "lowest average rank across Q1-Q4 among players qualified in every quarter; ties broken by best worst-quarter rank, then season points per game",
   "validation": {
-    "games_checked": 329,
+    "games_checked": 330,
     "mean_abs_quarter_points_vs_linescore": 0.006,
     "games_with_quarter_point_mismatch": 1,
     "mean_abs_all_points_vs_box": 0.006,
@@ -57,7 +57,9 @@
       "q4_rank": 13,
       "quarters_qualified": 4,
       "average_quarter_rank": 6.0,
-      "worst_quarter_rank": 13
+      "worst_quarter_rank": 13,
+      "rank_sd": 4.848,
+      "rank_range": 12
     },
     {
       "player_id": "5104157",
@@ -95,7 +97,9 @@
       "q4_rank": 16,
       "quarters_qualified": 4,
       "average_quarter_rank": 6.75,
-      "worst_quarter_rank": 16
+      "worst_quarter_rank": 16,
+      "rank_sd": 5.761,
+      "rank_range": 15
     },
     {
       "player_id": "3032977",
@@ -129,11 +133,13 @@
       "season_rank": 4,
       "q1_rank": 8,
       "q2_rank": 3,
-      "q3_rank": 5,
+      "q3_rank": 4,
       "q4_rank": 18,
       "quarters_qualified": 4,
-      "average_quarter_rank": 8.5,
-      "worst_quarter_rank": 18
+      "average_quarter_rank": 8.25,
+      "worst_quarter_rank": 18,
+      "rank_sd": 5.932,
+      "rank_range": 15
     },
     {
       "player_id": "4278073",
@@ -168,10 +174,12 @@
       "q1_rank": 4,
       "q2_rank": 5,
       "q3_rank": 1,
-      "q4_rank": 24,
+      "q4_rank": 25,
       "quarters_qualified": 4,
-      "average_quarter_rank": 8.5,
-      "worst_quarter_rank": 24
+      "average_quarter_rank": 8.75,
+      "worst_quarter_rank": 25,
+      "rank_sd": 9.497,
+      "rank_range": 24
     },
     {
       "player_id": "4433134",
@@ -209,7 +217,9 @@
       "q4_rank": 7,
       "quarters_qualified": 4,
       "average_quarter_rank": 10.25,
-      "worst_quarter_rank": 13
+      "worst_quarter_rank": 13,
+      "rank_sd": 2.165,
+      "rank_range": 6
     },
     {
       "player_id": "5041939",
@@ -243,11 +253,13 @@
       "season_rank": 9,
       "q1_rank": 10,
       "q2_rank": 21,
-      "q3_rank": 16,
+      "q3_rank": 15,
       "q4_rank": 11,
       "quarters_qualified": 4,
-      "average_quarter_rank": 14.5,
-      "worst_quarter_rank": 21
+      "average_quarter_rank": 14.25,
+      "worst_quarter_rank": 21,
+      "rank_sd": 4.323,
+      "rank_range": 11
     },
     {
       "player_id": "5142620",
@@ -281,11 +293,13 @@
       "season_rank": 10,
       "q1_rank": 27,
       "q2_rank": 6,
-      "q3_rank": 16,
+      "q3_rank": 15,
       "q4_rank": 11,
       "quarters_qualified": 4,
-      "average_quarter_rank": 15.0,
-      "worst_quarter_rank": 27
+      "average_quarter_rank": 14.75,
+      "worst_quarter_rank": 27,
+      "rank_sd": 7.758,
+      "rank_range": 21
     },
     {
       "player_id": "4566434",
@@ -316,14 +330,16 @@
       "q4_ppg": 7.05,
       "q4_mpg": 9.696,
       "q4_qualified": true,
-      "season_rank": 14,
+      "season_rank": 15,
       "q1_rank": 28,
       "q2_rank": 16,
-      "q3_rank": 21,
+      "q3_rank": 20,
       "q4_rank": 3,
       "quarters_qualified": 4,
-      "average_quarter_rank": 17.0,
-      "worst_quarter_rank": 28
+      "average_quarter_rank": 16.75,
+      "worst_quarter_rank": 28,
+      "rank_sd": 9.038,
+      "rank_range": 25
     }
   ]
 }

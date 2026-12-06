@@ -3,9 +3,9 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4065648,Jayson Tatum,BOS,21,23,198,251.98,9.429,11.999,True,2
 5104157,Victor Wembanyama,SA,22,24,178,171.13,8.091,7.779,True,3
 4278073,Shai Gilgeous-Alexander,OKC,21,22,166,232.43,7.905,11.068,True,4
-3202,Kevin Durant,HOU,22,22,166,227.48,7.545,10.34,True,5
+3202,Kevin Durant,HOU,23,23,172,239.48,7.478,10.412,True,5
 3112335,Nikola Jokic,DEN,20,20,149,232.82,7.45,11.641,True,6
-3136193,Devin Booker,PHX,21,21,154,234.1,7.333,11.148,True,7
+3136193,Devin Booker,PHX,22,22,161,246.1,7.318,11.186,True,7
 3032977,Giannis Antetokounmpo,MIA,20,21,143,172.88,7.15,8.644,True,8
 6583,Anthony Davis,WSH,19,22,134,172.5,7.053,9.079,True,9
 5041939,Cooper Flagg,DAL,21,22,144,198.7,6.857,9.462,True,10
@@ -30,11 +30,11 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4066261,Bam Adebayo,MIA,21,21,113,185.45,5.381,8.831,True,29
 3064514,Julius Randle,BKN,21,21,113,188.82,5.381,8.991,True,29
 6606,Damian Lillard,POR,18,23,96,153.18,5.333,8.51,True,31
-4396971,Naz Reid,CHA,20,20,105,180.6,5.25,9.03,True,32
-3936299,Jamal Murray,DEN,19,20,96,182.8,5.053,9.621,True,33
-4871144,Alperen Sengun,HOU,20,22,100,174.42,5.0,8.721,True,34
-3917376,Jaylen Brown,PHI,16,24,80,146.47,5.0,9.154,True,34
-4278078,P.J. Washington,DAL,20,22,100,159.4,5.0,7.97,True,34
+4871144,Alperen Sengun,HOU,21,23,111,182.25,5.286,8.679,True,32
+4396971,Naz Reid,CHA,20,20,105,180.6,5.25,9.03,True,33
+3936299,Jamal Murray,DEN,19,20,96,182.8,5.053,9.621,True,34
+3917376,Jaylen Brown,PHI,16,24,80,146.47,5.0,9.154,True,35
+4278078,P.J. Washington,DAL,20,22,100,159.4,5.0,7.97,True,35
 4395628,Zion Williamson,NO,20,23,99,165.08,4.95,8.254,True,37
 4277956,Jordan Poole,NO,17,23,84,75.95,4.941,4.468,True,38
 2595516,Norman Powell,CHI,13,21,64,95.72,4.923,7.363,True,39
@@ -55,12 +55,12 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 3992,James Harden,CLE,20,22,89,165.9,4.45,8.295,True,54
 3135045,Grayson Allen,CHA,16,20,71,111.13,4.438,6.946,True,55
 4397002,Ayo Dosunmu,MIN,23,23,102,194.83,4.435,8.471,True,56
-4684740,Amen Thompson,HOU,21,22,92,165.18,4.381,7.866,True,57
 4432848,Jaime Jaquez Jr.,MIL,21,23,92,151.42,4.381,7.21,True,57
-4432158,Evan Mobley,CLE,12,22,52,101.13,4.333,8.428,True,59
-4433627,Keyonte George,UTAH,22,23,95,191.97,4.318,8.726,True,60
-4709138,Brandin Podziemski,GS,19,21,82,154.97,4.316,8.156,True,61
-4432816,LaMelo Ball,MIN,19,23,82,146.03,4.316,7.686,True,61
+4432158,Evan Mobley,CLE,12,22,52,101.13,4.333,8.428,True,58
+4433627,Keyonte George,UTAH,22,23,95,191.97,4.318,8.726,True,59
+4709138,Brandin Podziemski,GS,19,21,82,154.97,4.316,8.156,True,60
+4432816,LaMelo Ball,MIN,19,23,82,146.03,4.316,7.686,True,60
+4684740,Amen Thompson,HOU,22,23,94,172.75,4.273,7.852,True,62
 4712849,Anthony Black,ORL,16,20,68,121.12,4.25,7.57,True,63
 4066259,De'Aaron Fox,SA,21,24,89,170.83,4.238,8.135,True,64
 4066328,Jarrett Allen,CLE,19,22,80,153.73,4.211,8.091,True,65
@@ -76,9 +76,9 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4251,Paul George,BOS,19,23,76,130.82,4.0,6.885,True,72
 5174563,Kyshawn George,WSH,22,22,87,190.63,3.955,8.665,True,76
 3064440,Zach LaVine,SAC,16,21,63,125.07,3.938,7.817,True,77
-4431671,Jaden McDaniels,MIN,23,23,89,215.82,3.87,9.383,True,78
-4431680,Onyeka Okongwu,ATL,22,22,85,164.3,3.864,7.468,True,79
-3155526,Dillon Brooks,PHX,21,21,81,152.5,3.857,7.262,True,80
+3155526,Dillon Brooks,PHX,22,22,86,160.07,3.909,7.276,True,78
+4431671,Jaden McDaniels,MIN,23,23,89,215.82,3.87,9.383,True,79
+4431680,Onyeka Okongwu,ATL,22,22,85,164.3,3.864,7.468,True,80
 4900671,Ajay Mitchell,OKC,20,22,77,136.8,3.85,6.84,True,81
 4431767,Christian Braun,DEN,19,20,73,174.25,3.842,9.171,True,82
 5037871,Dylan Harper,SA,19,24,73,159.23,3.842,8.381,True,82
@@ -93,14 +93,14 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4065732,De'Andre Hunter,SAC,19,21,68,175.43,3.579,9.233,True,92
 4395651,Coby White,CHA,13,20,46,73.03,3.538,5.618,True,93
 4711294,Matas Buzelis,CHI,21,21,73,145.0,3.476,6.905,True,94
-4066383,Miles Bridges,PHX,21,21,73,154.88,3.476,7.375,True,94
-4592479,Julian Champagnie,SA,24,24,83,178.22,3.458,7.426,True,96
-4395630,Devin Vassell,SA,22,24,76,181.18,3.455,8.236,True,97
+4592479,Julian Champagnie,SA,24,24,83,178.22,3.458,7.426,True,95
+4395630,Devin Vassell,SA,22,24,76,181.18,3.455,8.236,True,96
+4066383,Miles Bridges,PHX,22,22,76,161.83,3.455,7.356,True,96
 5124612,VJ Edgecombe,PHI,23,24,79,191.9,3.435,8.343,True,98
-4432639,Jabari Smith Jr.,HOU,22,22,75,191.38,3.409,8.699,True,99
-3157465,Duncan Robinson,DET,15,22,51,113.5,3.4,7.567,True,100
-1966,LeBron James,PHI,18,24,61,144.28,3.389,8.016,True,101
-3133603,Kelly Oubre Jr.,IND,20,22,67,131.58,3.35,6.579,True,102
+3157465,Duncan Robinson,DET,15,22,51,113.5,3.4,7.567,True,99
+1966,LeBron James,PHI,18,24,61,144.28,3.389,8.016,True,100
+3133603,Kelly Oubre Jr.,IND,20,22,67,131.58,3.35,6.579,True,101
+4432639,Jabari Smith Jr.,HOU,23,23,77,198.33,3.348,8.623,True,102
 4017837,Ivica Zubac,IND,17,22,56,116.18,3.294,6.834,True,103
 5107199,Daniss Jenkins,DET,22,22,72,142.28,3.273,6.467,True,104
 4684272,Ja'Kobe Walter,TOR,21,21,68,166.58,3.238,7.933,True,105
@@ -113,52 +113,52 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4278053,Davion Mitchell,MIA,21,21,65,175.12,3.095,8.339,True,112
 4433083,Cam Spencer,MEM,24,24,72,141.85,3.0,5.91,True,113
 4395702,Isaiah Joe,DET,12,22,36,80.0,3.0,6.667,True,113
-4437244,Jalen Green,PHX,20,21,60,135.42,3.0,6.771,True,113
+4437244,Jalen Green,PHX,20,22,60,135.42,3.0,6.771,True,113
 3150844,Moritz Wagner,BKN,17,21,51,94.55,3.0,5.562,True,113
 4591725,Ryan Rollins,MIL,21,23,63,140.1,3.0,6.671,True,113
 4066354,Payton Pritchard,BOS,23,23,68,147.62,2.957,6.418,True,118
 3064482,Bobby Portis,MIA,21,21,62,137.48,2.952,6.547,True,119
 5112087,Jaylen Wells,MEM,24,24,70,159.55,2.917,6.648,True,120
 5105565,Donovan Clingan,POR,23,23,67,164.13,2.913,7.136,True,121
-4432847,Terrence Shannon Jr.,MIN,20,23,58,110.07,2.9,5.503,True,122
-4397424,Neemias Queta,BOS,22,23,63,151.03,2.864,6.865,True,123
-4277905,Trae Young,WSH,22,22,63,198.5,2.864,9.023,True,123
-4432810,Isaiah Stewart,MEM,18,24,51,90.13,2.833,5.007,True,125
-5174983,Aday Mara,OKC,17,22,48,99.68,2.824,5.864,True,126
-4065731,Jay Huff,IND,17,22,48,70.43,2.824,4.143,True,126
-4433249,Moussa Diabate,CHA,17,20,48,125.72,2.824,7.395,True,126
-3914044,Landry Shamet,NY,22,22,62,147.72,2.818,6.714,True,129
-4781746,Javon Small,MEM,16,24,45,79.77,2.812,4.985,True,130
-4432194,Day'Ron Sharpe,BKN,21,21,59,137.32,2.81,6.539,True,131
-4397077,Jaxson Hayes,UTAH,19,23,53,125.15,2.789,6.587,True,132
-3133626,Kenrich Williams,OKC,22,22,61,122.62,2.773,5.573,True,133
-4433136,Walker Kessler,LAL,21,22,58,156.83,2.762,7.468,True,134
-4397014,Quentin Grimes,LAL,20,22,55,140.93,2.75,7.047,True,135
-3134908,Jakob Poeltl,TOR,19,21,52,137.53,2.737,7.239,True,136
-4431823,Miles McBride,NY,19,22,52,96.83,2.737,5.096,True,136
-5023693,Tyrese Proctor,CLE,21,22,57,98.65,2.714,4.698,True,138
-2991350,Alex Caruso,OKC,16,22,43,73.15,2.688,4.572,True,139
-4278355,Obi Toppin,IND,19,22,51,115.45,2.684,6.076,True,140
-4683778,Jared McCain,OKC,22,22,59,137.85,2.682,6.266,True,141
-3995,Jrue Holiday,POR,22,23,59,141.37,2.682,6.426,True,141
-4433192,Tari Eason,HOU,22,22,59,136.82,2.682,6.219,True,141
-4278585,Collin Gillespie,PHX,21,21,56,117.07,2.667,5.575,True,144
+4278585,Collin Gillespie,PHX,22,22,64,125.75,2.909,5.716,True,122
+4432847,Terrence Shannon Jr.,MIN,20,23,58,110.07,2.9,5.503,True,123
+4397424,Neemias Queta,BOS,22,23,63,151.03,2.864,6.865,True,124
+4277905,Trae Young,WSH,22,22,63,198.5,2.864,9.023,True,124
+4432810,Isaiah Stewart,MEM,18,24,51,90.13,2.833,5.007,True,126
+5174983,Aday Mara,OKC,17,22,48,99.68,2.824,5.864,True,127
+4065731,Jay Huff,IND,17,22,48,70.43,2.824,4.143,True,127
+4433249,Moussa Diabate,CHA,17,20,48,125.72,2.824,7.395,True,127
+3914044,Landry Shamet,NY,22,22,62,147.72,2.818,6.714,True,130
+4781746,Javon Small,MEM,16,24,45,79.77,2.812,4.985,True,131
+4432194,Day'Ron Sharpe,BKN,21,21,59,137.32,2.81,6.539,True,132
+4397077,Jaxson Hayes,UTAH,19,23,53,125.15,2.789,6.587,True,133
+3133626,Kenrich Williams,OKC,22,22,61,122.62,2.773,5.573,True,134
+4433136,Walker Kessler,LAL,21,22,58,156.83,2.762,7.468,True,135
+4397014,Quentin Grimes,LAL,20,22,55,140.93,2.75,7.047,True,136
+3134908,Jakob Poeltl,TOR,19,21,52,137.53,2.737,7.239,True,137
+4431823,Miles McBride,NY,19,22,52,96.83,2.737,5.096,True,137
+5023693,Tyrese Proctor,CLE,21,22,57,98.65,2.714,4.698,True,139
+2991350,Alex Caruso,OKC,16,22,43,73.15,2.688,4.572,True,140
+4278355,Obi Toppin,IND,19,22,51,115.45,2.684,6.076,True,141
+4683778,Jared McCain,OKC,22,22,59,137.85,2.682,6.266,True,142
+3995,Jrue Holiday,POR,22,23,59,141.37,2.682,6.426,True,142
+4433192,Tari Eason,HOU,23,23,61,142.18,2.652,6.182,True,144
 4278594,Naji Marshall,DAL,19,22,50,110.8,2.632,5.832,True,145
 4395626,Tre Jones,CHI,21,21,55,106.47,2.619,5.07,True,146
 4278580,Sandro Mamukelashvili,LAL,22,22,57,130.85,2.591,5.948,True,147
 3133628,Myles Turner,MIL,19,23,49,138.97,2.579,7.314,True,148
 4432241,Jamal Shead,TOR,21,21,54,121.65,2.571,5.793,True,149
-2990992,Marcus Smart,HOU,16,22,41,94.23,2.562,5.89,True,150
-4576087,Peyton Watson,CLE,18,22,46,124.28,2.556,6.905,True,151
-3078576,Derrick White,BOS,22,23,55,131.8,2.5,5.991,True,152
-4869342,Dyson Daniels,ATL,22,22,55,176.65,2.5,8.03,True,152
-2991230,Fred VanVleet,HOU,18,22,45,150.8,2.5,8.378,True,152
-4397020,Luguentz Dort,ATL,22,22,54,148.38,2.455,6.745,True,155
+4576087,Peyton Watson,CLE,18,22,46,124.28,2.556,6.905,True,150
+3078576,Derrick White,BOS,22,23,55,131.8,2.5,5.991,True,151
+4869342,Dyson Daniels,ATL,22,22,55,176.65,2.5,8.03,True,151
+2991230,Fred VanVleet,HOU,19,23,47,159.17,2.474,8.377,True,153
+4397020,Luguentz Dort,ATL,22,22,54,148.38,2.455,6.745,True,154
+4711272,Reed Sheppard,HOU,20,23,49,84.93,2.45,4.247,True,155
 4600663,Zach Edey,MEM,18,24,44,86.92,2.444,4.829,True,156
 4277919,Mo Bamba,UTAH,16,23,39,83.45,2.438,5.216,True,157
 2990984,Buddy Hield,CHI,19,21,46,90.35,2.421,4.755,True,158
-5241364,Bennett Stirtz,OKC,22,22,53,106.18,2.409,4.827,True,159
-4711272,Reed Sheppard,HOU,19,22,45,81.62,2.368,4.296,True,160
+2990992,Marcus Smart,HOU,17,23,41,98.98,2.412,5.823,True,159
+5241364,Bennett Stirtz,OKC,22,22,53,106.18,2.409,4.827,True,160
 3147657,Mikal Bridges,NY,22,22,52,162.43,2.364,7.383,True,161
 4871145,Josh Giddey,CHI,20,21,47,147.92,2.35,7.396,True,162
 4277847,Wendell Carter Jr.,ORL,20,20,47,167.37,2.35,8.368,True,162
@@ -194,22 +194,22 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4592691,Jake LaRavia,LAL,21,22,42,126.52,2.0,6.025,True,193
 4432165,Jalen Suggs,ORL,12,20,24,88.02,2.0,7.335,True,193
 2991070,Jerami Grant,MEM,15,24,30,75.07,2.0,5.004,True,193
-4278402,Jordan Goodwin,PHX,17,21,34,101.9,2.0,5.994,True,193
 4712896,Noah Clowney,BKN,21,21,42,101.03,2.0,4.811,True,193
 4431687,Patrick Williams,CHI,14,21,28,61.47,2.0,4.39,True,193
-3907498,Matisse Thybulle,LAL,22,22,43,127.5,1.955,5.795,True,199
-4431893,Jamison Battle,TOR,21,21,41,117.08,1.952,5.575,True,200
-2991139,Kris Dunn,LAC,21,21,41,128.22,1.952,6.106,True,200
-4601023,Oso Ighodaro,PHX,19,21,37,126.28,1.947,6.646,True,202
-4433137,Ziaire Williams,LAL,19,22,37,100.78,1.947,5.304,True,202
-4066211,Robert Williams III,POR,17,23,33,83.02,1.941,4.883,True,204
-3138160,Caleb Martin,DAL,15,22,29,91.67,1.933,6.111,True,205
-2990969,Georges Niang,GS,21,21,40,91.88,1.905,4.375,True,206
-5203685,Khaman Maluach,PHX,21,21,40,115.45,1.905,5.498,True,206
-3062679,Josh Hart,NY,17,22,32,155.15,1.882,9.126,True,208
-3136196,Trey Lyles,MIN,23,23,43,101.05,1.87,4.393,True,209
-3978,DeMar DeRozan,DEN,18,20,33,87.72,1.833,4.873,True,210
-5105623,Kel'el Ware,MIL,23,23,42,120.62,1.826,5.244,True,211
+3907498,Matisse Thybulle,LAL,22,22,43,127.5,1.955,5.795,True,198
+4431893,Jamison Battle,TOR,21,21,41,117.08,1.952,5.575,True,199
+2991139,Kris Dunn,LAC,21,21,41,128.22,1.952,6.106,True,199
+4433137,Ziaire Williams,LAL,19,22,37,100.78,1.947,5.304,True,201
+4066211,Robert Williams III,POR,17,23,33,83.02,1.941,4.883,True,202
+3138160,Caleb Martin,DAL,15,22,29,91.67,1.933,6.111,True,203
+2990969,Georges Niang,GS,21,21,40,91.88,1.905,4.375,True,204
+4278402,Jordan Goodwin,PHX,18,22,34,106.33,1.889,5.907,True,205
+3062679,Josh Hart,NY,17,22,32,155.15,1.882,9.126,True,206
+3136196,Trey Lyles,MIN,23,23,43,101.05,1.87,4.393,True,207
+4601023,Oso Ighodaro,PHX,20,22,37,131.33,1.85,6.567,True,208
+3978,DeMar DeRozan,DEN,18,20,33,87.72,1.833,4.873,True,209
+5105623,Kel'el Ware,MIL,23,23,42,120.62,1.826,5.244,True,210
+5203685,Khaman Maluach,PHX,22,22,40,122.08,1.818,5.549,True,211
 4684806,Taylor Hendricks,MEM,19,24,34,78.15,1.789,4.113,True,212
 2583632,Royce O'Neale,CHA,18,20,32,84.33,1.778,4.685,True,213
 2995706,Mario Hezonja,CLE,21,22,37,84.95,1.762,4.045,True,214
@@ -285,7 +285,7 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4432446,Jabari Walker,PHI,20,24,36,78.77,1.8,3.938,False,
 4432907,Justin Champagnie,WSH,4,22,7,22.57,1.75,5.642,False,
 3134903,Gary Payton II,GS,19,21,33,49.23,1.737,2.591,False,
-4888725,Ryan Dunn,PHX,21,21,36,78.17,1.714,3.722,False,
+4888725,Ryan Dunn,PHX,22,22,38,83.22,1.727,3.783,False,
 5242496,Noa Essengue,CHI,20,21,34,72.95,1.7,3.647,False,
 3934723,Thomas Bryant,CLE,16,22,27,59.58,1.688,3.724,False,
 4397233,Pete Nance,MIL,6,23,10,23.18,1.667,3.864,False,
@@ -293,7 +293,7 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 5044385,Leonard Miller,CHI,13,21,20,38.82,1.538,2.986,False,
 3133635,Jevon Carter,ORL,15,20,23,41.78,1.533,2.786,False,
 5175647,Hugo Gonzalez,BOS,23,23,35,78.52,1.522,3.414,False,
-3102529,Clint Capela,HOU,8,22,12,32.2,1.5,4.025,False,
+3102529,Clint Capela,HOU,8,23,12,32.2,1.5,4.025,False,
 4348700,Goga Bitadze,ORL,18,20,26,68.67,1.444,3.815,False,
 4277951,Luka Garza,BOS,23,23,33,56.57,1.435,2.459,False,
 3146557,Jock Landale,ATL,10,22,14,33.72,1.4,3.372,False,
@@ -316,6 +316,7 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4277811,Collin Sexton,LAL,21,22,24,45.08,1.143,2.147,False,
 4397475,AJ Green,MIL,22,23,25,60.07,1.136,2.73,False,
 3134916,Jordan McLaughlin,SA,16,24,18,27.53,1.125,1.721,False,
+2991235,Steven Adams,HOU,8,23,9,30.28,1.125,3.785,False,
 4277843,Gary Trent Jr.,MIL,10,23,11,23.0,1.1,2.3,False,
 5211983,Pacome Dadiet,NY,11,22,12,31.87,1.091,2.897,False,
 4997526,Ousmane Dieng,MIL,13,23,14,41.72,1.077,3.209,False,
@@ -325,7 +326,6 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4432107,Marcus Sasser,DAL,13,22,13,25.85,1.0,1.988,False,
 4702134,Norchad Omier,CLE,7,22,7,9.08,1.0,1.298,False,
 4593016,Quinten Post,MEM,15,24,15,47.18,1.0,3.146,False,
-2991235,Steven Adams,HOU,7,22,7,26.43,1.0,3.776,False,
 4896372,Walter Clayton Jr.,DAL,21,22,20,69.08,0.952,3.29,False,
 4432582,Max Christie,DAL,19,22,18,75.05,0.947,3.95,False,
 4432808,James Wiseman,NY,12,22,11,22.7,0.917,1.892,False,
@@ -354,9 +354,9 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4066650,Zach Collins,CHI,13,21,9,47.37,0.692,3.644,False,
 5174655,Chaney Johnson,BKN,15,21,10,46.63,0.667,3.109,False,
 5289900,Mohamed Diawara,NY,12,22,8,16.42,0.667,1.368,False,
-3913174,Luke Kennard,PHX,20,21,13,36.87,0.65,1.843,False,
 4873090,Labaron Philon Jr.,PHI,17,24,11,22.75,0.647,1.338,False,
 4845374,Bub Carrington,WSH,19,22,12,41.5,0.632,2.184,False,
+3913174,Luke Kennard,PHX,21,22,13,40.5,0.619,1.929,False,
 5211176,Tidjane Salaun,CHA,18,20,11,27.9,0.611,1.55,False,
 4280151,Corey Kispert,ATL,15,22,9,37.53,0.6,2.502,False,
 4277848,Marvin Bagley III,DEN,20,20,12,13.47,0.6,0.673,False,
@@ -385,18 +385,18 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4702670,Grant Nelson,BKN,6,21,2,19.43,0.333,3.239,False,
 4277922,Jericho Sims,MIL,12,23,4,25.8,0.333,2.15,False,
 4701208,Moussa Cisse,DAL,12,22,4,3.15,0.333,0.263,False,
-4432827,Oscar Tshiebwe,HOU,12,22,4,9.47,0.333,0.789,False,
+4432827,Oscar Tshiebwe,HOU,12,23,4,9.47,0.333,0.789,False,
 4065813,Alpha Diallo,DEN,7,20,2,5.42,0.286,0.774,False,
 4066993,Dru Smith,MIA,7,21,2,11.27,0.286,1.61,False,
-4066268,Duop Reath,PHX,7,21,2,7.37,0.286,1.052,False,
 4703115,Jaron Pierre Jr.,NO,7,23,2,10.33,0.286,1.476,False,
 4898010,Jaylin Sellers,CHI,7,21,2,2.78,0.286,0.398,False,
 4433629,Ryan Nembhard,DEN,7,20,2,8.28,0.286,1.183,False,
 5217746,Yang Hansen,POR,11,23,3,9.43,0.273,0.858,False,
 4433225,Tyler Kolek,NY,19,22,5,37.3,0.263,1.963,False,
+4066268,Duop Reath,PHX,8,22,2,7.37,0.25,0.921,False,
 4703889,Jayson Kent,POR,12,23,3,20.5,0.25,1.708,False,
 4397882,Tolu Smith,DET,12,22,3,12.17,0.25,1.014,False,
-3037789,Bogdan Bogdanovic,HOU,21,22,5,24.18,0.238,1.152,False,
+3037789,Bogdan Bogdanovic,HOU,21,23,5,24.18,0.238,1.152,False,
 5075626,Baba Miller,LAC,17,21,4,21.75,0.235,1.279,False,
 4397251,Ron Harper Jr.,BOS,14,23,3,5.7,0.214,0.407,False,
 5142621,Chris Cenac Jr.,BOS,10,23,2,14.87,0.2,1.487,False,
@@ -416,7 +416,7 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 5214989,Bogoljub Markovic,MIL,3,23,0,0.0,0.0,0.0,False,
 4683774,Bronny James,LAL,7,22,0,0.0,0.0,0.0,False,
 4684208,Brooks Barnhizer,OKC,14,22,0,14.23,0.0,1.017,False,
-5105837,Bruce Thornton,HOU,12,22,0,0.0,0.0,0.0,False,
+5105837,Bruce Thornton,HOU,13,23,0,0.0,0.0,0.0,False,
 4433144,Caleb Love,PHI,5,24,0,0.0,0.0,0.0,False,
 4845363,Cam Christie,LAC,9,21,0,3.43,0.0,0.381,False,
 4432174,Cam Thomas,UTAH,2,23,0,4.25,0.0,2.125,False,
@@ -437,15 +437,15 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 5105841,Felix Okpara,WSH,3,22,0,0.0,0.0,0.0,False,
 4433618,Harrison Ingram,UTAH,1,23,0,0.0,0.0,0.0,False,
 5107818,Isaac Jones,DET,6,22,0,0.0,0.0,0.0,False,
-4592857,Isaiah Crawford,HOU,13,22,0,1.17,0.0,0.09,False,
+4592857,Isaiah Crawford,HOU,14,23,0,1.17,0.0,0.083,False,
 5061585,Isaiah Evans,MIN,8,23,0,0.0,0.0,0.0,False,
 5107968,Ja'Kobi Gillespie,SA,5,24,0,0.0,0.0,0.0,False,
 4683730,Jaden Akins,NY,2,22,0,0.27,0.0,0.133,False,
 4868423,Jaden Hardy,LAL,8,22,0,0.0,0.0,0.0,False,
-3136777,Jae'Sean Tate,HOU,11,22,0,0.85,0.0,0.077,False,
+3136777,Jae'Sean Tate,HOU,12,23,0,0.85,0.0,0.071,False,
 4683934,Jahmai Mashack,MEM,13,24,0,29.33,0.0,2.256,False,
 4398390,Jalen Pickett,LAC,6,21,0,0.0,0.0,0.0,False,
-4280245,Jamaree Bouyea,PHX,8,21,0,0.0,0.0,0.0,False,
+4280245,Jamaree Bouyea,PHX,9,22,0,0.0,0.0,0.0,False,
 5105806,Jett Howard,DAL,8,22,0,0.0,0.0,0.0,False,
 4593043,John Tonje,POR,6,23,0,0.0,0.0,0.0,False,
 4433569,Johni Broome,MIN,1,23,0,0.0,0.0,0.0,False,
@@ -456,7 +456,7 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4431786,Keshad Johnson,MIA,2,21,0,0.0,0.0,0.0,False,
 4397140,Kevin Porter Jr.,ORL,1,20,0,2.77,0.0,2.767,False,
 4997530,Khalifa Diop,CLE,1,22,0,0.0,0.0,0.0,False,
-5041953,Koa Peat,PHX,11,21,0,0.0,0.0,0.0,False,
+5041953,Koa Peat,PHX,12,22,0,0.0,0.0,0.0,False,
 4683736,Kobe Bufkin,UTAH,1,23,0,0.0,0.0,0.0,False,
 4397784,Malachi Smith,TOR,5,21,0,1.92,0.0,0.383,False,
 4712862,Malik Dia,NO,2,23,0,0.0,0.0,0.0,False,
@@ -470,8 +470,8 @@ player_id,player_name,team,games_played,team_games,points,minutes,points_per_gam
 4278076,Nick Richards,MIA,7,21,0,0.0,0.0,0.0,False,
 5159925,Nikola Topic,OKC,3,22,0,4.52,0.0,1.506,False,
 4701225,PJ Hall,CHA,2,20,0,0.0,0.0,0.0,False,
-4592714,Pat Spencer,PHX,5,21,0,0.0,0.0,0.0,False,
-5105977,Rasheer Fleming,PHX,6,21,0,0.0,0.0,0.0,False,
+4592714,Pat Spencer,PHX,5,22,0,0.0,0.0,0.0,False,
+5105977,Rasheer Fleming,PHX,7,22,0,0.0,0.0,0.0,False,
 5099752,Rayan Rupert,PHI,5,24,0,1.23,0.0,0.247,False,
 4432187,Reece Beekman,WSH,1,22,0,0.0,0.0,0.0,False,
 5177362,Riley Minix,CLE,4,22,0,7.53,0.0,1.883,False,

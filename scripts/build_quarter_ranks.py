@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import statistics
 import sys
 import time
 import urllib.error
@@ -418,6 +419,8 @@ def rank_players(players: dict[str, dict]) -> list[dict]:
         row["quarters_qualified"] = len(ranks)
         row["average_quarter_rank"] = round(sum(ranks) / len(ranks), 3) if len(ranks) == 4 else ""
         row["worst_quarter_rank"] = max(ranks) if len(ranks) == 4 else ""
+        row["rank_sd"] = round(statistics.pstdev(ranks), 3) if len(ranks) == 4 else ""
+        row["rank_range"] = (max(ranks) - min(ranks)) if len(ranks) == 4 else ""
     return rows
 
 
@@ -554,7 +557,9 @@ def write_outputs(rows: list[dict], games: list[dict], game_count: int) -> None:
                 f"q{period}_rank",
             ]
         )
-    rank_fields.extend(["quarters_qualified", "average_quarter_rank", "worst_quarter_rank"])
+    rank_fields.extend(
+        ["quarters_qualified", "average_quarter_rank", "worst_quarter_rank", "rank_sd", "rank_range"]
+    )
     ranked = [row for row in rows if row["games_played"] > 0]
     ranked.sort(
         key=lambda row: (
@@ -564,6 +569,62 @@ def write_outputs(rows: list[dict], games: list[dict], game_count: int) -> None:
         )
     )
     write_csv(DATA / "ranks" / "player-quarter-ranks.csv", ranked, rank_fields)
+
+    quarter_names = {1: "1st", 2: "2nd", 3: "3rd", 4: "4th"}
+    kings = []
+    for period in (1, 2, 3, 4):
+        pool = [row for row in rows if row[f"q{period}_rank"] == 1]
+        pool.sort(key=lambda row: row["player_name"])
+        if not pool:
+            continue
+        king = pool[0]
+        kings.append(
+            {
+                "place": period,
+                "quarter": quarter_names[period],
+                "player_id": king["player_id"],
+                "player_name": king["player_name"],
+                "team": king["team"],
+                "games_played": king["games_played"],
+                "points": king[f"q{period}_points"],
+                "points_per_game": king[f"q{period}_ppg"],
+                "rank": 1,
+            }
+        )
+    write_csv(
+        DATA / "ranks" / "quarter-kings.csv",
+        kings,
+        ["place", "quarter", "player_id", "player_name", "team", "games_played", "points", "points_per_game", "rank"],
+    )
+
+    steadiest = [row for row in rows if row["quarters_qualified"] == 4]
+    steadiest.sort(
+        key=lambda row: (
+            row["rank_sd"],
+            row["rank_range"],
+            row["average_quarter_rank"],
+            row["player_name"],
+        )
+    )
+    write_csv(
+        DATA / "ranks" / "rank-variability.csv",
+        steadiest,
+        [
+            "player_id",
+            "player_name",
+            "team",
+            "games_played",
+            "q1_rank",
+            "q2_rank",
+            "q3_rank",
+            "q4_rank",
+            "rank_sd",
+            "rank_range",
+            "average_quarter_rank",
+            "season_ppg",
+            "season_rank",
+        ],
+    )
 
     leaders = most_consistent(rows, limit=8)
     dates = sorted(game["date"] for game in games if game.get("date"))
@@ -609,6 +670,8 @@ def write_outputs(rows: list[dict], games: list[dict], game_count: int) -> None:
             "data/2026-27/quarters/season.csv": "Full-game points, used for the season scoring rank",
             "data/2026-27/ranks/player-quarter-ranks.csv": "One row per player with season rank and each quarter rank",
             "data/2026-27/ranks/most-consistent.json": "Players qualified in all four quarters, best average rank first",
+            "data/2026-27/ranks/quarter-kings.csv": "The rank-1 scorer in each quarter",
+            "data/2026-27/ranks/rank-variability.csv": "Players qualified in all four quarters, smallest rank spread first",
         },
         "through": payload["through"],
         "games": game_count,
