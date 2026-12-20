@@ -27,7 +27,7 @@ DATA = ROOT / "data" / "2026-27"
 CACHE = DATA / ".cache" / "games"
 SEASON = "2026-27"
 SEASON_START = date(2026, 10, 1)
-SEASON_END = date(2026, 12, 6)
+SEASON_END = date(2026, 12, 19)
 QUARTER_SECONDS = 12 * 60
 MIN_MPG = 4.0
 MIN_GAME_FRACTION = 0.5
@@ -672,6 +672,7 @@ def write_outputs(rows: list[dict], games: list[dict], game_count: int) -> None:
             "data/2026-27/ranks/most-consistent.json": "Players qualified in all four quarters, best average rank first",
             "data/2026-27/ranks/quarter-kings.csv": "The rank-1 scorer in each quarter",
             "data/2026-27/ranks/rank-variability.csv": "Players qualified in all four quarters, smallest rank spread first",
+            "data/2026-27/ranks/trade-fits.json": "Three fourth-quarter roster fits from the quarter scoring",
         },
         "through": payload["through"],
         "games": game_count,

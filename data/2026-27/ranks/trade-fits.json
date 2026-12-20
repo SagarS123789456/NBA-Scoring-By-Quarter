@@ -1,0 +1,56 @@
+{
+  "through": "2026-12-20",
+  "games": 413,
+  "league_q4_ppg": 27.28,
+  "note": "Roster fits from quarter scoring. These are not contract or salary proposals.",
+  "correction": "San Antonio does not lose the fourth quarter. The Spurs outscore opponents by 1.0 in the fourth. Their scoring does fall from 30.0 in the second quarter to 26.9 in the fourth, and Victor Wembanyama drops from 9.21 points per game in the second to 6.29 in the fourth.",
+  "trades": [
+    {
+      "team": "BOS",
+      "team_name": "Celtics",
+      "record": "21-8",
+      "team_q4_ppg": 25.2,
+      "team_q4_diff": -1.0,
+      "team_q1_diff": 5.1,
+      "team_q2_diff": 4.6,
+      "need": "Boston scores 25.2 in the fourth, second-lowest in the league. They win the first quarter by 5.1 and the second by 4.6, then lose the fourth by 1.0.",
+      "player_id": "3936299",
+      "player_name": "Jamal Murray",
+      "player_team": "DEN",
+      "player_q4_rank": 1,
+      "player_q4_ppg": 7.92,
+      "why": "Jayson Tatum is 2nd in the league in the first quarter at 9.27 points per game and 89th in the fourth at 3.38. Boston's best qualified fourth-quarter scorer is Paul George, 28th at 4.96. Murray is 1st in the fourth at 7.92, and his scoring rises from 5.29 in the first quarter to 7.92 in the fourth."
+    },
+    {
+      "team": "LAL",
+      "team_name": "Lakers",
+      "record": "21-6",
+      "team_q4_ppg": 27.4,
+      "team_q4_diff": -1.6,
+      "team_q1_diff": 4.3,
+      "need": "The Lakers win the first quarter by 4.3 and lose the fourth by 1.6, the worst fourth-quarter margin of these three teams.",
+      "player_id": "4433134",
+      "player_name": "Scottie Barnes",
+      "player_team": "TOR",
+      "player_q4_rank": 2,
+      "player_q4_ppg": 7.45,
+      "why": "Luka Doncic scores 13.96 in the first quarter, first in the league, and 6.30 in the fourth, 11th. Austin Reaves is already 4th in the fourth at 7.09, so the Lakers are not empty there. Barnes is 2nd in the fourth at 7.45, and the fourth is his best quarter: 8th, 15th, 16th, then 2nd."
+    },
+    {
+      "team": "SA",
+      "team_name": "Spurs",
+      "record": "23-7",
+      "team_q4_ppg": 26.9,
+      "team_q4_diff": 1.0,
+      "team_q2_diff": 4.1,
+      "team_q3_diff": 4.0,
+      "need": "The Spurs still win the fourth, by 1.0. The lead they build is in the second and third, by 4.1 and 4.0, and fourth-quarter scoring falls to 26.9, below the league average of 27.3.",
+      "player_id": "4566434",
+      "player_name": "Franz Wagner",
+      "player_team": "ORL",
+      "player_q4_rank": 3,
+      "player_q4_ppg": 7.22,
+      "why": "Victor Wembanyama is 1st in the second quarter at 9.21 and 12th in the fourth at 6.29. Murray is the better fourth-quarter scorer, but Boston's fourth is the one that actually breaks. Wagner is 3rd in the fourth at 7.22, and the fourth is his best quarter: 32nd, 11th, 24th, then 3rd."
+    }
+  ]
+}

@@ -10,17 +10,18 @@
     "data/2026-27/ranks/player-quarter-ranks.csv": "One row per player with season rank and each quarter rank",
     "data/2026-27/ranks/most-consistent.json": "Players qualified in all four quarters, best average rank first",
     "data/2026-27/ranks/quarter-kings.csv": "The rank-1 scorer in each quarter",
-    "data/2026-27/ranks/rank-variability.csv": "Players qualified in all four quarters, smallest rank spread first"
+            "data/2026-27/ranks/rank-variability.csv": "Players qualified in all four quarters, smallest rank spread first",
+            "data/2026-27/ranks/trade-fits.json": "Three fourth-quarter roster fits from the quarter scoring"
   },
-  "through": "2026-12-06",
-  "games": 330,
+  "through": "2026-12-20",
+  "games": 413,
   "validation": {
-    "games_checked": 330,
-    "mean_abs_quarter_points_vs_linescore": 0.006,
+    "games_checked": 413,
+    "mean_abs_quarter_points_vs_linescore": 0.005,
     "games_with_quarter_point_mismatch": 1,
-    "mean_abs_all_points_vs_box": 0.006,
+    "mean_abs_all_points_vs_box": 0.005,
     "games_with_box_point_mismatch": 1,
     "median_max_player_minute_gap": 0.483,
-    "games_with_minute_gap_over_2": 24
+    "games_with_minute_gap_over_2": 32
   }
 }

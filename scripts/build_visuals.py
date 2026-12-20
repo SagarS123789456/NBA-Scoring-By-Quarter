@@ -93,6 +93,22 @@ def font(name: str, size: int) -> ImageFont.FreeTypeFont:
     return ImageFont.truetype(str(FONTS / name), size)
 
 
+def wrap(text: str, chosen: ImageFont.FreeTypeFont, max_width: int) -> list[str]:
+    lines: list[str] = []
+    current = ""
+    for word in text.split():
+        trial = word if not current else f"{current} {word}"
+        if chosen.getlength(trial) <= max_width:
+            current = trial
+        else:
+            if current:
+                lines.append(current)
+            current = word
+    if current:
+        lines.append(current)
+    return lines
+
+
 def fit(text: str, max_width: int, start: int, face: str = "segoeuib.ttf", minimum: int = 15) -> ImageFont.FreeTypeFont:
     size = start
     while size > minimum:
@@ -169,6 +185,24 @@ def save(image: Image.Image, name: str) -> None:
     image.convert("RGB").save(OUT / name, "PNG", optimize=True)
 
 
+def through_label(manifest: dict) -> str:
+    _year, month, day = manifest["through"].split("-")
+    months = {
+        "01": "JAN", "02": "FEB", "03": "MAR", "04": "APR", "05": "MAY", "06": "JUN",
+        "07": "JUL", "08": "AUG", "09": "SEP", "10": "OCT", "11": "NOV", "12": "DEC",
+    }
+    return f"{months[month]} {int(day)}"
+
+
+def ordinal(value: str | int) -> str:
+    number = int(value)
+    if 10 <= number % 100 <= 20:
+        suffix = "th"
+    else:
+        suffix = {1: "st", 2: "nd", 3: "rd"}.get(number % 10, "th")
+    return f"{number}{suffix}"
+
+
 def footer(draw: ImageDraw.ImageDraw, width: int, height: int, sentence: str) -> None:
     body = font("segoeui.ttf", 18)
     draw.text((48, height - 46), sentence, font=body, fill=MUTED, anchor="ls")
@@ -192,7 +226,7 @@ def kings(manifest: dict, rows: list[dict]) -> None:
     image, draw = new_board(width, height)
     header_block(
         draw,
-        f"2026–27  ·  {manifest['games']} GAMES THROUGH DEC 6",
+        f"2026–27  ·  {manifest['games']} GAMES THROUGH {through_label(manifest)}",
         "Kings of the quarter",
         "The player with the most points per game in that period.",
     )
@@ -237,7 +271,7 @@ def leaderboard(manifest: dict, period: int, rows: list[dict]) -> None:
     hue = team_hue(leader["team"])
     header_block(
         draw,
-        f"2026–27  ·  {manifest['games']} GAMES THROUGH DEC 6",
+        f"2026–27  ·  {manifest['games']} GAMES THROUGH {through_label(manifest)}",
         f"{quarter} quarter",
         "Points scored in this quarter, divided by games played.",
     )
@@ -326,7 +360,7 @@ def steadiest(manifest: dict, rows: list[dict]) -> None:
     hue = team_hue(hero["team"])
     header_block(
         draw,
-        f"2026–27  ·  {manifest['games']} GAMES THROUGH DEC 6",
+        f"2026–27  ·  {manifest['games']} GAMES THROUGH {through_label(manifest)}",
         "The rank that barely moves",
         "Standard deviation of the four quarter ranks. Lower means he scores in the same place every period.",
     )
@@ -345,7 +379,7 @@ def steadiest(manifest: dict, rows: list[dict]) -> None:
         draw.text((x + 48, 492), label, font=font("segoeuib.ttf", 13), fill=MUTED, anchor="mt")
         draw.text((x + 48, 518), str(rank), font=font("segoeuib.ttf", 28), fill=INK, anchor="mt")
     chart_panel(image, draw, (820, 220, width - 48, height - 78), rows[:3], 24, hero["player_name"])
-    footer(draw, width, height, f"{hero['player_name']} is {hero['season_rank']}th in the league at {float(hero['season_ppg']):.1f} points per game. He qualified in all four quarters.")
+    footer(draw, width, height, f"{hero['player_name']} is {ordinal(hero['season_rank'])} in the league at {float(hero['season_ppg']):.1f} points per game. He qualified in all four quarters.")
     save(image, "steadiest-ranks.png")
 
 
@@ -356,7 +390,7 @@ def best_average(manifest: dict, rows: list[dict]) -> None:
     hue = team_hue(hero["team"])
     header_block(
         draw,
-        f"2026–27  ·  {manifest['games']} GAMES THROUGH DEC 6",
+        f"2026–27  ·  {manifest['games']} GAMES THROUGH {through_label(manifest)}",
         "Best average rank",
         "Mean of the four quarter ranks. A player can lead this list and still drop off in one quarter.",
     )
@@ -370,9 +404,45 @@ def best_average(manifest: dict, rows: list[dict]) -> None:
     sentence = "  ·  ".join(f"Q{q} {rank}" for q, rank in zip((1, 2, 3, 4), ranks))
     draw.text((270, 470), sentence, font=font("segoeuib.ttf", 18), fill=INK, anchor="lt")
     draw.text((270, 508), f"{float(hero['season_ppg']):.1f} points per game for the season", font=font("segoeui.ttf", 18), fill=MUTED, anchor="lt")
-    chart_panel(image, draw, (820, 220, width - 48, height - 78), rows[:5], 26, hero["player_name"])
+    worst = max(int(row[f"q{q}_rank"]) for row in rows[:5] for q in (1, 2, 3, 4))
+    chart_panel(image, draw, (820, 220, width - 48, height - 78), rows[:5], max(26, worst + 1), hero["player_name"])
     footer(draw, width, height, "Lines use each player’s franchise color. 1 is the top of the chart. Overtime points are not in any quarter.")
     save(image, "best-average-rank.png")
+
+
+def trades(manifest: dict) -> None:
+    payload = json.loads((DATA / "ranks" / "trade-fits.json").read_text(encoding="utf-8"))
+    width, height = 1760, 1040
+    image, draw = new_board(width, height)
+    header_block(
+        draw,
+        f"2026–27  ·  {manifest['games']} GAMES THROUGH {through_label(manifest)}",
+        "Three fourth-quarter fits",
+        "A team whose fourth quarter drops, matched to a player who scores in that quarter.",
+    )
+    top = 200
+    row_h = 250
+    for index, trade in enumerate(payload["trades"]):
+        y = top + index * row_h
+        team_hue_color = team_hue(trade["team"])
+        player_hue = team_hue(trade["player_team"])
+        draw.rounded_rectangle((48, y, width - 48, y + row_h - 16), radius=18, fill=(22, 23, 27))
+        draw.rectangle((48, y, 56, y + row_h - 16), fill=team_hue_color)
+        draw.text((80, y + 22), f"{index + 1}", font=font("segoeuib.ttf", 28), fill=MUTED, anchor="lt")
+        draw.text((128, y + 24), trade["team_name"].upper(), font=font("segoeuib.ttf", 26), fill=INK, anchor="lt")
+        draw.text((128, y + 60), f"{trade['record']}   ·   4TH QUARTER {trade['team_q4_ppg']:.1f} PPG   ·   MARGIN {trade['team_q4_diff']:+.1f}", font=font("segoeui.ttf", 16), fill=MUTED, anchor="lt")
+        body = font("segoeui.ttf", 17)
+        for line_index, line in enumerate(wrap(trade["need"], body, 1040)[:2]):
+            draw.text((128, y + 92 + line_index * 22), line, font=body, fill=INK, anchor="lt")
+        face = avatar(trade["player_id"], player_hue, diameter=92, ring=5)
+        image.alpha_composite(face, (width - 48 - 28 - face.width, y + 28))
+        draw.text((width - 64 - face.width, y + 48), trade["player_name"], font=fit(trade["player_name"], 360, 24), fill=INK, anchor="rt")
+        draw.text((width - 64 - face.width, y + 82), f"4TH  ·  {ordinal(trade['player_q4_rank'])}  ·  {trade['player_q4_ppg']:.2f} PPG", font=font("segoeuib.ttf", 16), fill=player_hue, anchor="rt")
+        why_font = font("segoeui.ttf", 16)
+        for line_index, line in enumerate(wrap(trade["why"], why_font, 1080)[:4]):
+            draw.text((128, y + 142 + line_index * 20), line, font=why_font, fill=MUTED, anchor="lt")
+    footer(draw, width, height, "Fits from quarter scoring only. Not a contract or salary proposal. Overtime is excluded from the quarter ranks.")
+    save(image, "trade-fits.png")
 
 
 def main() -> None:
@@ -385,6 +455,7 @@ def main() -> None:
     steadiest(manifest, steady_rows)
     leaders = json.loads((DATA / "ranks" / "most-consistent.json").read_text(encoding="utf-8"))["leaders"]
     best_average(manifest, leaders)
+    trades(manifest)
     print(f"wrote stat cards to {OUT}")
 
 
